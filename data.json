@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-11-28T07:55:46.743Z",
+  "savedAt": "2026-11-30T16:58:02.819Z",
   "campagnes": {
     "2024": {
       "periodes": [
@@ -1040,7 +1040,7 @@
         {
           "mois": "Novembre",
           "annee": 2026,
-          "litres": ""
+          "litres": "5 286"
         },
         {
           "mois": "Décembre",
@@ -1063,7 +1063,7 @@
           "litres": ""
         }
       ],
-      "_updatedAt": 1795852543736
+      "_updatedAt": 1796057879797
     },
     "name": "Calendrier d'Alimentation Beaufort",
     "short_name": "Beaufort",
