@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T15:08:19.964Z",
+  "savedAt": "2026-12-11T15:08:39.112Z",
   "campagnes": {
     "2024": {
       "periodes": [
@@ -862,8 +862,8 @@
           "vlTaries": "6",
           "pensionT": "",
           "pensionTaries": "",
-          "ration": "",
-          "concentre": ""
+          "ration": "Herbe foin",
+          "concentre": "Herbe foin"
         },
         {
           "periode": "16 - 31 décembre 2026",
@@ -1063,7 +1063,7 @@
           "litres": ""
         }
       ],
-      "_updatedAt": 1797001699519
+      "_updatedAt": 1797001715813
     },
     "version": 1,
     "savedAt": "2026-09-20T18:35:27.602Z",
